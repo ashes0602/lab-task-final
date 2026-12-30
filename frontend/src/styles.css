@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #18231f; background: #f6f8f7; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; cursor: pointer; }
+.shell { max-width: 1040px; margin: 0 auto; padding: 28px 34px 34px; }
+.nav { display: flex; justify-content: space-between; align-items: center; }
+.brand { display: flex; gap: 10px; align-items: center; font-family: 'Space Grotesk'; font-weight: 700; font-size: 21px; letter-spacing: -.6px; }
+.brand-mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: #18352b; color: #d4f264; font-size: 16px; }
+.live { color: #69736f; font-size: 13px; display: flex; gap: 8px; align-items: center; }
+.live-dot, .green-dot { width: 7px; height: 7px; border-radius: 50%; background: #79b744; display: inline-block; }
+.hero { padding: 78px 0 42px; }
+.eyebrow { color: #78918a; font-size: 11px; letter-spacing: 1.4px; font-weight: 700; margin: 0 0 12px; }
+h1, h2 { font-family: 'Space Grotesk'; letter-spacing: -1.8px; margin: 0; }
+h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1; }
+.intro { color: #77817d; font-size: 16px; margin: 18px 0 0; }
+.dashboard-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 16px; }
+.occupancy-card, .actions-card { background: #fff; border: 1px solid #e5eae8; border-radius: 18px; padding: 25px; box-shadow: 0 5px 18px rgba(30, 58, 48, .03); }
+.occupancy-card { background: #18352b; color: #f5f8f5; border: none; }
+.card-top, .availability { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+.capacity { color: #9eb1aa; }.number-row { display: flex; align-items: baseline; gap: 12px; margin: 37px 0 26px; }.number-row strong { font: 600 76px/0.9 'Space Grotesk'; letter-spacing: -5px; }.number-row span { color: #aabbb5; font-size: 14px; }
+.progress-track { height: 7px; border-radius: 9px; background: #365349; overflow: hidden; }.progress-fill { height: 100%; min-width: 3px; border-radius: inherit; background: #d4f264; transition: width .25s ease; }.availability { margin-top: 13px; color: #aabbb5; }.availability span:first-child { display: flex; gap: 8px; align-items: center; }.availability .green-dot { background: #d4f264; }
+.pulse { font-size: 11px; color: #79b744; }.buttons { display: grid; gap: 10px; margin-top: 32px; }.buttons button { height: 52px; border-radius: 10px; border: none; text-align: left; padding: 0 18px; font-weight: 600; display: flex; gap: 11px; align-items: center; }.buttons button span { font-size: 23px; line-height: 0; }.entry { background: #18352b; color: white; }.exit { background: #f0f4f2; color: #18352b; }.exit:disabled { opacity: .48; cursor: not-allowed; }.hint { font-size: 11px; color: #9aa5a1; margin: 16px 0 0; }
+.activity-section { margin-top: 58px; }.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 18px; }.section-heading h2 { font-size: 26px; }.count { color: #89938f; font-size: 12px; padding-bottom: 3px; }.activity-list { border-top: 1px solid #e2e8e5; }.activity-row { display: flex; align-items: center; gap: 14px; padding: 17px 4px; border-bottom: 1px solid #e2e8e5; }.activity-icon { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-size: 16px; }.activity-icon.entry { background: #edf7df; color: #659633; }.activity-icon.exit { background: #f0f1f1; color: #71807a; }.activity-row b { display: block; font-size: 14px; font-weight: 600; }.activity-row small { display: block; color: #8a9691; font-size: 12px; margin-top: 3px; }.activity-occupancy { margin-left: auto; color: #7b8782; font-size: 13px; }.empty { color: #8a9691; padding: 24px 4px; font-size: 14px; } footer { margin-top: 63px; color: #9aa5a1; font-size: 12px; } footer span { padding: 0 5px; color: #d1d8d5; }
+@media (max-width: 680px) { .shell { padding: 22px 18px 28px; }.hero { padding: 58px 0 32px; }.dashboard-grid { grid-template-columns: 1fr; }.number-row strong { font-size: 68px; }.activity-section { margin-top: 42px; } }
